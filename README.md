@@ -17,7 +17,7 @@ In Greek, *Poietes* means "creator" or "maker." I approach software development 
 * **Backend & ORM:** Express.js, Sequelize ORM, RESTful APIs
 * **Databases:** MySQL (`+07:00` timezone configurations), MongoDB, SQL Server
 * **Automation, AI & Payments:** `@whiskeysockets/baileys` (WhatsApp Automation), OCR Processing, Gemini API, QRIS / Notification Listener Bridges
-* **Infrastructure & DevOps:** Git, GitHub, Linux/Ubuntu VPS, Cloudflare DNS, Jagoan Hosting, Rumahweb
+* **Infrastructure & DevOps:** Git, GitHub, Linux/Ubuntu VPS, Cloudflare DNS
 
 ---
 

@@ -2,8 +2,10 @@
 **Full-Stack Web Programmer & Founder of Arca Solusi Semesta**  
 📍 Based in Tulungagung, East Java, Indonesia | 🌍 Open for Remote Roles, Freelance & B2B Collaborations
 
----
 > 🇮🇩 **Versi Bahasa Indonesia:** Baca profil versi Indonesia untuk peluang kerja & kolaborasi di **[README.id.md](./README.id.md)**.
+
+---
+
 ### 🏛️ About Me
 I am a **Full-Stack Developer** with **4+ years of software development experience** and the founder of **Arca Solusi Semesta** (`arcasolusisemesta.com`). I build practical web applications, business operational platforms, WhatsApp automation workflows, and payment-integrated tools across retail, property management, finance, and customer support.
 
@@ -41,8 +43,11 @@ Public repositories for backend reference and community learning (including **Tu
 | Repository | Focus | Highlights |
 | :--- | :--- | :--- |
 | **[node-mysql-production-kit](https://github.com/PoietesDev/node-mysql-production-kit)** | Production REST API Starter | JWT access & refresh token rotation, RBAC, HMAC-SHA256 webhook verification, idempotency key handling, Docker Compose, and `EN`/`ID` docs. |
-| **[node-mysql-kit](https://github.com/PoietesDev/node-mysql-kit)** | Beginner CRUD API Starter | Clean Express + Sequelize + MySQL starter for learning structured REST APIs. |
+| **[express-webhook-idempotency](https://github.com/PoietesDev/express-webhook-idempotency)** | Express Webhook Middleware | Zero-dependency HMAC-SHA256 signature verification, timestamp replay protection, and `Idempotency-Key` deduplication. |
 | **[qris-payload-kit](https://github.com/PoietesDev/qris-payload-kit)** | EMVCo QRIS Utility | Zero-dependency TLV parser, CRC16-CCITT (`6304`) verifier, and dynamic QRIS payload builder. |
+| **[offline-first-sync-queue](https://github.com/PoietesDev/offline-first-sync-queue)** | Offline Sync Utility | Queue mechanism to buffer, retry, and synchronize local operations reliably when connectivity returns. |
+| **[node-mysql-kit](https://github.com/PoietesDev/node-mysql-kit)** | Beginner CRUD API Starter | Clean Express + Sequelize + MySQL starter for learning structured REST APIs. |
+| **[WaBot](https://github.com/PoietesDev/WaBot)** | WhatsApp Bot Starter | Modular Node.js WhatsApp automation foundation built with Baileys for workflow integrations. |
 
 ---
 

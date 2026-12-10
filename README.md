@@ -12,12 +12,12 @@ In Greek, *Poietes* means "creator" or "maker." I approach software development 
 ---
 
 ### 🛠️ Tech Stack & Tools
-* **Languages & Core:** JavaScript (Node.js), TypeScript, Java, PHP, HTML5, CSS3
-* **Frontend & Mobile:** React.js, Vue.js, Tailwind CSS, Capacitor (Android Native)
-* **Backend & ORM:** Express.js, Sequelize ORM, RESTful APIs
-* **Databases:** MySQL (`+07:00` timezone configurations), MongoDB, SQL Server
-* **Automation, AI & Payments:** `@whiskeysockets/baileys` (WhatsApp Automation), OCR Processing, Gemini API, QRIS / Notification Listener Bridges
-* **Infrastructure & DevOps:** Git, GitHub, Linux/Ubuntu VPS, Cloudflare DNS
+- **Languages & Core:** JavaScript (Node.js), TypeScript, Java, PHP, HTML5, CSS3
+- **Frontend & Mobile:** React.js, Vue.js, Tailwind CSS, Capacitor (Android Native)
+- **Backend & ORM:** Express.js, Sequelize ORM, RESTful APIs
+- **Databases:** MySQL (`+07:00` timezone configurations), MongoDB, SQL Server
+- **Automation, AI & Payments:** `@whiskeysockets/baileys` (WhatsApp Automation), OCR Processing, Gemini API, QRIS / Notification Listener Bridges
+- **Infrastructure & DevOps:** Git, GitHub, Docker, Linux/Ubuntu VPS, Cloudflare DNS
 
 ---
 
@@ -36,6 +36,17 @@ Systems and platforms engineered across the **Arca Solusi Semesta** suite:
 
 ---
 
+### 📦 Open-Source Starters & Developer Utilities
+Public repositories built for production reference and community learning (including **Tulungagung Dev**):
+
+| Repository | Focus | Highlights |
+| :--- | :--- | :--- |
+| **[node-mysql-production-kit](https://github.com/PoietesDev/node-mysql-production-kit)** | Production REST API Starter | JWT Access & Refresh Token rotation, RBAC, HMAC-SHA256 Webhook verification, Idempotency-Key guard, Docker Compose, and bilingual docs (`EN`/`ID`). |
+| **[node-mysql-kit](https://github.com/PoietesDev/node-mysql-kit)** | Beginner CRUD API Starter | Clean Express + Sequelize + MySQL boilerplate designed for learning structured backend fundamentals. |
+| **[qris-payload-kit](https://github.com/PoietesDev/qris-payload-kit)** | EMVCo QRIS Utility | Zero-dependency TLV parser, CRC16-CCITT (`6304`) validator, and dynamic QRIS payload builder. |
+
+---
+
 ### 📊 GitHub Stats
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=PoietesDev&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
@@ -44,9 +55,9 @@ Systems and platforms engineered across the **Arca Solusi Semesta** suite:
 ---
 
 ### 📫 Let's Connect
-* 🌐 **Company:** [Arca Solusi Semesta](https://arcasolusisemesta.com)
-* 💼 **Email:** tafsiralamsyach@gmail.com
-* 💬 **WhatsApp:** +62 831-7576-5979
-* 🐙 **GitHub:** [PoietesDev](https://github.com/PoietesDev)
+- 🌐 **Company:** [Arca Solusi Semesta](https://arcasolusisemesta.com)
+- 💼 **Email:** [chevy@arcasolusisemesta.com](mailto:chevy@arcasolusisemesta.com)
+- 💬 **WhatsApp:** +62 831-7576-5979
+- 🐙 **GitHub:** [PoietesDev](https://github.com/PoietesDev)
 
 > *“Crafting reliable code and seamless systems to bring digital ideas to life remotely.”*

@@ -1,10 +1,9 @@
 ### Hi there, I'm Chevy Tafsir Alamsyach (PoietesDev) 👋
-> 🇮🇩 **Versi Bahasa Indonesia:** Baca profil versi Indonesia untuk peluang kerja & kolaborasi di **[README.id.md](./README.id.md)**.
 **Full-Stack Web Programmer & Founder of Arca Solusi Semesta**  
 📍 Based in Tulungagung, East Java, Indonesia | 🌍 Open for Remote Roles, Freelance & B2B Collaborations
 
 ---
-
+> 🇮🇩 **Versi Bahasa Indonesia:** Baca profil versi Indonesia untuk peluang kerja & kolaborasi di **[README.id.md](./README.id.md)**.
 ### 🏛️ About Me
 I am a **Full-Stack Developer** with **4+ years of software development experience** and the founder of **Arca Solusi Semesta** (`arcasolusisemesta.com`). I build practical web applications, business operational platforms, WhatsApp automation workflows, and payment-integrated tools across retail, property management, finance, and customer support.
 

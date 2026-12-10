@@ -2,6 +2,8 @@
 **Full-Stack Web Programmer & Founder Arca Solusi Semesta**  
 📍 Domisili di Tulungagung, Jawa Timur | 💼 Terbuka untuk Peluang Kerja Remote, Onsite (Jakarta Timur, Bandung, dll.) & Kolaborasi B2B/Proyek
 
+> 🇬🇧 **English Version:** Read the English profile for global remote roles & collaborations in **[README.md](./README.md)**.
+
 ---
 
 ### 🏛️ Tentang Saya
@@ -41,8 +43,11 @@ Repositori publik untuk referensi arsitektur maupun bahan belajar bersama komuni
 | Repositori | Fokus | Isi Utama |
 | :--- | :--- | :--- |
 | **[node-mysql-production-kit](https://github.com/PoietesDev/node-mysql-production-kit)** | Starter REST API Produksi | Rotasi *Access & Refresh Token* JWT, RBAC, verifikasi *Webhook* HMAC-SHA256, *Idempotency-Key*, Docker Compose, dan dokumentasi `EN`/`ID`. |
-| **[node-mysql-kit](https://github.com/PoietesDev/node-mysql-kit)** | Starter CRUD Pemula | Struktur dasar Express + Sequelize + MySQL yang rapi untuk belajar alur API. |
+| **[express-webhook-idempotency](https://github.com/PoietesDev/express-webhook-idempotency)** | Middleware Webhook Express | Verifikasi *signature* HMAC-SHA256, proteksi *replay* timestamp, dan penanganan `Idempotency-Key` tanpa dependensi eksternal. |
 | **[qris-payload-kit](https://github.com/PoietesDev/qris-payload-kit)** | Utilitas Payload QRIS EMVCo | Parser TLV, validasi *checksum* CRC16-CCITT (`6304`), dan pembentuk payload QRIS dinamis. |
+| **[offline-first-sync-queue](https://github.com/PoietesDev/offline-first-sync-queue)** | Antrean Sinkronisasi Offline | Utilitas antrean untuk menyimpan, mencoba ulang, dan menyinkronkan operasi lokal saat koneksi kembali pulih. |
+| **[node-mysql-kit](https://github.com/PoietesDev/node-mysql-kit)** | Starter CRUD Pemula | Struktur dasar Express + Sequelize + MySQL yang rapi untuk belajar alur API. |
+| **[WaBot](https://github.com/PoietesDev/WaBot)** | Starter Bot WhatsApp | Fondasi modular otomasi WhatsApp berbasis Node.js & Baileys untuk integrasi alur kerja. |
 
 ---
 

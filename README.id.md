@@ -18,7 +18,7 @@ Fokus utama saya membangun aplikasi web, sistem operasional bisnis, otomasi What
 - **Frontend & Mobile:** React.js, Vue.js, jQuery, Tailwind CSS, Capacitor (Android Native)
 - **Backend & API:** Express.js, Sequelize ORM, RESTful API, arsitektur *modular monolith*
 - **Database & Server:** MySQL, MongoDB, SQL Server, administrasi Linux/Ubuntu VPS, Cloudflare DNS, Vercel
-- **Otomasi, AI & Pembayaran:** `@whiskeysockets/baileys` (WhatsApp automation), OCR, Gemini API, integrasi QRIS / *payment gateway* & *notification listener*
+- **Otomasi, AI & Pembayaran:** `@whiskeysockets/baileys` (WhatsApp automation), OCR, Gemini API & Groq API, integrasi QRIS / *payment gateway* & *notification listener*
 
 ---
 
@@ -28,7 +28,7 @@ Beberapa sistem dan modul yang telah dikembangkan dalam ekosistem **Arca Solusi 
 | Produk / Sistem | Ringkasan Fungsi | Teknologi |
 | :--- | :--- | :--- |
 | **Arca POS & Arca Ritel** | Sistem kasir (POS) dan operasional ritel meliputi stok/inventaris, katalog produk, multi-cabang/kasir, dan laporan. | Node.js, Express, Sequelize, MySQL, React, TypeScript, Tailwind CSS |
-| **ArcaBot & Asisten Keuangan** | Otomasi WhatsApp untuk baca struk (OCR), pencatatan keuangan, rekap kas, dan pembuatan laporan Excel. | Node.js, Baileys, Sequelize, MySQL, OCR, Gemini API |
+| **ArcaBot & Asisten Keuangan** | Otomasi WhatsApp untuk baca struk (OCR), pencatatan keuangan, rekap kas, dan pembuatan laporan Excel. | Node.js, Baileys, Sequelize, MySQL, OCR, Gemini API, Groq API |
 | **Arca QRIS (`arca-payment`)** | Verifikasi notifikasi pembayaran dengan jembatan *background listener* Android native dan pengiriman payload terverifikasi. | Capacitor, Java (`NotificationListenerService`), React, TypeScript |
 | **Arca Kos** | Manajemen rumah kos (kamar, penghuni, tagihan, serta pengingat pembayaran otomatis via WhatsApp). | React, TypeScript, Sequelize, MySQL, WhatsApp Automation |
 | **Arca CS** | Alur otomasi dan penanganan pesan layanan pelanggan. | Node.js, WhatsApp API, MySQL |
@@ -42,6 +42,7 @@ Repositori publik untuk referensi arsitektur maupun bahan belajar bersama komuni
 
 | Repositori | Fokus | Isi Utama |
 | :--- | :--- | :--- |
+| **[react-node-mysql-webhook-admin](https://github.com/PoietesDev/react-node-mysql-webhook-admin)** | Starter Admin Panel & Simulator Webhook | UI Admin Panel React + TypeScript + Vite (*sidebar* desktop + *bottom menu* HP), lapisan API terpusat, rotasi token JWT, RBAC, `Idempotency-Key`, dan simulator *webhook* HMAC-SHA256. |
 | **[node-mysql-production-kit](https://github.com/PoietesDev/node-mysql-production-kit)** | Starter REST API Produksi | Rotasi *Access & Refresh Token* JWT, RBAC, verifikasi *Webhook* HMAC-SHA256, *Idempotency-Key*, Docker Compose, dan dokumentasi `EN`/`ID`. |
 | **[express-webhook-idempotency](https://github.com/PoietesDev/express-webhook-idempotency)** | Middleware Webhook Express | Verifikasi *signature* HMAC-SHA256, proteksi *replay* timestamp, dan penanganan `Idempotency-Key` tanpa dependensi eksternal. |
 | **[qris-payload-kit](https://github.com/PoietesDev/qris-payload-kit)** | Utilitas Payload QRIS EMVCo | Parser TLV, validasi *checksum* CRC16-CCITT (`6304`), dan pembentuk payload QRIS dinamis. |

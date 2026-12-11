@@ -18,7 +18,7 @@ In Greek, *Poietes* means "creator" or "maker." I focus on writing clean, reliab
 - **Frontend & Mobile:** React.js, Vue.js, jQuery, Tailwind CSS, Capacitor (Android Native)
 - **Backend & APIs:** Express.js, Sequelize ORM, RESTful APIs, Modular Monolith Architecture
 - **Databases & Infrastructure:** MySQL, MongoDB, SQL Server, Linux/Ubuntu VPS, Cloudflare DNS, Vercel
-- **Automation, AI & Payments:** `@whiskeysockets/baileys` (WhatsApp Automation), OCR Processing, Gemini API, QRIS & Payment Gateway Integrations
+- **Automation, AI & Payments:** `@whiskeysockets/baileys` (WhatsApp Automation), OCR Processing, Gemini API & Groq API, QRIS & Payment Gateway Integrations
 
 ---
 
@@ -28,7 +28,7 @@ Selected systems engineered within the **Arca Solusi Semesta** suite:
 | Product / System | Overview | Tech Stack |
 | :--- | :--- | :--- |
 | **Arca POS & Arca Ritel** | Point-of-sale and retail operations platform covering stock/inventory, catalog management, cashier/branch flows, and reporting. | Node.js, Express, Sequelize, MySQL, React, TypeScript, Tailwind CSS |
-| **ArcaBot & Finance Assistant** | WhatsApp automation bots for receipt OCR parsing, expense/cash tracking, and Excel report generation. | Node.js, Baileys, Sequelize, MySQL, OCR, Gemini API |
+| **ArcaBot & Finance Assistant** | WhatsApp automation bots for receipt OCR parsing, expense/cash tracking, and Excel report generation. | Node.js, Baileys, Sequelize, MySQL, OCR, Gemini API, Groq API |
 | **Arca QRIS (`arca-payment`)** | Payment notification verification app with native Android listener bridging and signed payload forwarding. | Capacitor, Java (`NotificationListenerService`), React, TypeScript |
 | **Arca Kos** | Boarding house management system for rooms, tenants, billing, and automated WhatsApp reminders. | React, TypeScript, Sequelize, MySQL, WhatsApp Automation |
 | **Arca CS** | Customer service automation and messaging workflow system. | Node.js, WhatsApp API, MySQL |
@@ -38,10 +38,11 @@ Selected systems engineered within the **Arca Solusi Semesta** suite:
 ---
 
 ### 📦 Open-Source Starters & Developer Utilities
-Public repositories for backend reference and community learning (including **Tulungagung Dev**):
+Public repositories for backend/full-stack reference and community learning (including **Tulungagung Dev**):
 
 | Repository | Focus | Highlights |
 | :--- | :--- | :--- |
+| **[react-node-mysql-webhook-admin](https://github.com/PoietesDev/react-node-mysql-webhook-admin)** | Full-Stack Admin Panel & Webhook Simulator | React + TypeScript + Vite admin UI (desktop sidebar + mobile bottom menu), modular API layer, JWT token rotation, RBAC, `Idempotency-Key`, and HMAC-SHA256 webhook simulator. |
 | **[node-mysql-production-kit](https://github.com/PoietesDev/node-mysql-production-kit)** | Production REST API Starter | JWT access & refresh token rotation, RBAC, HMAC-SHA256 webhook verification, idempotency key handling, Docker Compose, and `EN`/`ID` docs. |
 | **[express-webhook-idempotency](https://github.com/PoietesDev/express-webhook-idempotency)** | Express Webhook Middleware | Zero-dependency HMAC-SHA256 signature verification, timestamp replay protection, and `Idempotency-Key` deduplication. |
 | **[qris-payload-kit](https://github.com/PoietesDev/qris-payload-kit)** | EMVCo QRIS Utility | Zero-dependency TLV parser, CRC16-CCITT (`6304`) verifier, and dynamic QRIS payload builder. |

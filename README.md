@@ -7,7 +7,7 @@
 ---
 
 ### 🏛️ About Me
-I am a **Full-Stack Developer** with **4+ years of software development experience** and the founder of **Arca Solusi Semesta** (`arcasolusisemesta.com`). I build practical web applications, business operational platforms, WhatsApp automation workflows, and payment-integrated tools across retail, property management, finance, and customer support.
+I am a **Full-Stack Developer** with **4+ years of software development experience** and the founder of **Arca Solusi Semesta** (`arcasolusisemesta.com`). I build practical, **SEO-ready** web applications, business operational platforms, WhatsApp automation workflows, and payment-integrated tools across retail, property management, finance, and customer support.
 
 In Greek, *Poietes* means "creator" or "maker." I focus on writing clean, reliable, and maintainable code that solves real operational bottlenecks—from point-of-sale and inventory workflows to automated reporting and payment verification.
 
@@ -19,6 +19,7 @@ In Greek, *Poietes* means "creator" or "maker." I focus on writing clean, reliab
 - **Backend & APIs:** Express.js, Sequelize ORM, RESTful APIs, Modular Monolith Architecture
 - **Databases & Infrastructure:** MySQL, MongoDB, SQL Server, Linux/Ubuntu VPS, Cloudflare DNS, Vercel
 - **Automation, AI & Payments:** `@whiskeysockets/baileys` (WhatsApp Automation), OCR Processing, Gemini API & Groq API, QRIS & Payment Gateway Integrations
+- **SEO, Analytics & Growth Tech:** Technical SEO (SSR/Metadata, Sitemap, Structured Data), Google Tag Manager (GTM), Google Analytics 4 (GA4), Google Search Console, Google Ads Conversion Tracking
 
 ---
 
